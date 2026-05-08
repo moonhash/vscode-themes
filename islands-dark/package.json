@@ -1,0 +1,28 @@
+{
+  "name": "islands-dark-theme",
+  "displayName": "Islands Dark Sunset",
+  "description": "Dark color theme inspired by JetBrains' Islands Dark scheme. Accurate Go semantic highlighting (function declaration vs call, type declaration vs reference).",
+  "version": "0.0.2",
+  "publisher": "moonhash",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "islands", "jetbrains", "intellij", "goland", "go", "golang"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/moonhash/vscode-themes",
+    "directory": "islands-dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Islands Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/islands-dark-color-theme.json"
+      }
+    ]
+  }
+}

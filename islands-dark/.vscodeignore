@@ -1,0 +1,7 @@
+.vscode/**
+.git/**
+.gitignore
+.vscodeignore
+node_modules/**
+*.vsix
+make-icon.ps1

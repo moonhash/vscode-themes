@@ -1,0 +1,15 @@
+Islands Dark for VS Code
+Copyright (c) 2026 moonhash
+
+This product includes color values derived from intellij-community
+(https://github.com/JetBrains/intellij-community), specifically:
+  - colorSchemes/IslandSchemeDark.xml
+  - platform/platform-resources/src/themes/expUI/expUI_darkScheme.xml
+
+intellij-community is licensed under the Apache License, Version 2.0.
+The full Apache 2.0 license is available at:
+  https://www.apache.org/licenses/LICENSE-2.0
+
+This product is not affiliated with, endorsed by, or sponsored by
+JetBrains s.r.o. "JetBrains", "IntelliJ", and "GoLand" are trademarks
+of JetBrains s.r.o.
